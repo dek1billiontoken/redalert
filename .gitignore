@@ -1,0 +1,9 @@
+.env
+.redalert/
+workspace/
+reports/
+*.db
+*.db-wal
+*.db-shm
+/redalert
+/redalert.exe
